@@ -1,14 +1,14 @@
 # Installation of the server libraries #
 Installation requires the placing of three jar files into the IS lib/jars directory:
-* For 9.0 to 9.7 place them in SoftwareAG/IntegrationServer/lib/jars
-* For 9.8 onwards, place them in the lib/jars of the instance e.g SoftwareAG/IntegrationServer/instances/default/lib/jars
+* For 9.0 to 9.7 place them in _SoftwareAG/IntegrationServer/lib/jars_
+* For 9.8 onwards, place them in the _lib/jars_ of the instance e.g _SoftwareAG/IntegrationServer/instances/default/lib/jars_
 
 The jars required are
 * wm-aop-1.0.1.jar
 * wm-aop-util-1.0.1.jar
 * commons-jexl-2.1.1.jar
 
-Edit the file SoftwareAG/IntegrationServer/config/invokemanager.cnf   (For 9.8 and onwards, again edit in the instance directory, e.g. SoftwareAG/IntegrationServer/instances/default/config/invokemanager.cnf )  and replace with this content:
+Edit the file _SoftwareAG/IntegrationServer/config/invokemanager.cnf_   (For 9.8 and onwards, again edit in the instance directory, e.g. _SoftwareAG/IntegrationServer/instances/default/config/invokemanager.cnf_ )  and replace with this content:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -32,7 +32,6 @@ If you are licensed and already testing with WmTestSuite you can run both togeth
     </array>
   </record>
 </IDataXMLCoder>
-
 ```
 After making the change restart the server.
 # Installation of the IS support package #
