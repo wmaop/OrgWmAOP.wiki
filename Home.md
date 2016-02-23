@@ -8,3 +8,6 @@ OrgWmAOP is the Integration Server supporting package for the wm-aop mocking fra
 * Have a series of conditions for a mocked service with a default if none of the conditions match
 * Create assertions that can apply before or after a service so that its possible to prove a service has been executed.   Assertions can also have conditions to verify that the pipeline had the expected content.
 * Return either random or sequenced content from a mock to very its output every time its called
+
+# Getting started
+Ensure you have [installed the wm-aop libraries within Integration Server](https://github.com/wmaop/wm-aop/wiki/Installation-within-Integration-Server).
