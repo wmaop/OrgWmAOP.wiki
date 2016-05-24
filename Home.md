@@ -13,5 +13,5 @@ OrgWmAOP is the Integration Server supporting package for the wm-aop mocking fra
 # Getting started
 * Obtain the latest release version [ ![Download](https://api.bintray.com/packages/wmaop/generic/OrgWmAOP/images/download.svg) ](https://bintray.com/wmaop/generic/OrgWmAOP/_latestVersion)
 * Ensure you have [installed the wm-aop libraries within Integration Server](https://github.com/wmaop/wm-aop/wiki/Installation-within-Integration-Server).
-*Once done and the server restarted, [install this OrgWmAOP package into the same IS instance](Installation-in-Integration-Server).
+* Once done and the server restarted, [install this OrgWmAOP package into the same IS instance](Installation-in-Integration-Server).
 
